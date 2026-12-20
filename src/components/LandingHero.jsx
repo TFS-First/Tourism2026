@@ -16,7 +16,7 @@ const LandingHero = ({ onStart, onSelectTab }) => (
 `}</style>
     <header className="nile-nav">
       <button className="nile-brand" onClick={() => window.scrollTo({top:0,behavior:'smooth'})}><span>𓆣</span><div><b>المصرية القديمة</b><small>ANCIENT EGYPTIAN</small></div></button>
-      <nav className="nile-links" aria-label="التنقل"><button onClick={onStart}>رحلة التعلّم</button><button onClick={() => onSelectTab('learn')}>الرموز الهيروغليفية</button><button onClick={() => onSelectTab('vocab')}>قاموس الكلمات</button></nav>
+      <nav className="nile-links" aria-label="التنقل"><button onClick={() => onSelectTab('intro')}>المقدمة (المقالي)</button><button onClick={onStart}>رحلة التعلّم</button><button onClick={() => onSelectTab('learn')}>الرموز الهيروغليفية</button><button onClick={() => onSelectTab('vocab')}>قاموس الكلمات</button></nav>
       <div style={{display:'flex',alignItems:'center',gap:'10px'}}>
         <a href="portal.html" className="nile-nav-cta" style={{display:'inline-flex',alignItems:'center',gap:'6px',textDecoration:'none',background:'#fff9ed',color:'#1e757c',fontWeight:'bold'}}><span>🏛️</span><span>بوابة سياحة 2026</span></a>
         <button className="nile-nav-cta" onClick={onStart}>ادخل عالم الأجداد ←</button>
