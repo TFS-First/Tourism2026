@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اللغة الإسبانية السياحية — سياحة 2026</title>
+  <meta name="description" content="المنهج الكامل للغة الإسبانية السياحية من الصفر للامتحان: Ser و Estar، Hay و Está، أدوات الاستفهام، الأفعال، الوحدة 22 الأغذية، الوحدة 36 الفندق، المصطلحات السياحية، والمقالي التاريخي." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            nile: { 50: '#f0f9f9', 100: '#d7efef', 600: '#1e757c', 700: '#185f65', 800: '#144c51', 900: '#0e3437' },
+            papyrus: { 50: '#faf5ea', 100: '#f5ecd6', 200: '#ebd9b4', 300: '#d8bd85', 400: '#c5a360' },
+          },
+          fontFamily: { cairo: ['Cairo', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Cairo', sans-serif; background: #faf5e9; color: #233e3b; overflow-x: clip; }
+    h1, h2, h3, h4 { line-height: 1.75 !important; }
+    p, .leading-relaxed { line-height: 2.0 !important; }
+    .es { direction: ltr; unicode-bidi: isolate; font-weight: 700; color: #9a3412; }
+    .card-hover { transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 16px 30px -10px rgba(180, 83, 9, 0.16); }
+  </style>
+  <link rel="stylesheet" href="../assets/course-ui.css">
+</head>
+<body class="min-h-screen flex flex-col justify-between">
+
+  <!-- Header -->
+  <header class="course-header bg-[#faf5e9] border-b border-[#ad8b5025]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-2 min-w-0 text-right">
+        <span class="text-2xl sm:text-3xl" aria-hidden="true">🇪🇸</span>
+        <span class="min-w-0">
+          <b class="block text-sm sm:text-base text-slate-800">اللغة الإسبانية السياحية</b>
+          <small class="block text-[10px] text-[#9b7949]" dir="ltr">ESPAÑOL PARA TURISMO 2026</small>
+        </span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-bold text-[#65726b]">
+        <a href="#exam-guide" class="text-rose-700 hover:text-rose-900 transition font-extrabold">📝 خريطة الامتحان</a>
+        <a href="#pronunciation" class="hover:text-amber-700 transition">🔤 النطق من الصفر</a>
+        <a href="#modules" class="hover:text-amber-700 transition">📚 وحدات المنهج</a>
+      </nav>
+      <a href="../portal.html" class="inline-flex items-center gap-1.5 border border-[#b89a674f] px-3 py-1.5 rounded-full text-xs font-bold text-[#6d593a] bg-white shadow-sm">
+        <span>🏛️</span><span class="hidden sm:inline">بوابة سياحة 2026</span><span>←</span>
+      </a>
+    </div>
+    <details class="course-mobile-nav">
+      <summary>تنقل بين المواد وأقسام الإسباني</summary>
+      <nav class="course-mobile-nav-links" aria-label="تنقل المواد">
+        <a href="../portal.html">بوابة المواد</a>
+        <a href="index.html">فهرس الإسباني</a>
+        <a href="grammar-ser-estar-hay.html">Ser / Estar / Hay</a>
+        <a href="grammar-interrogatives-order.html">الاستفهام والترتيب</a>
+        <a href="unit-22-alimentos.html">الوحدة 22: الأغذية</a>
+        <a href="unit-36-hotel.html">الوحدة 36: الفندق</a>
+        <a href="terminology.html">المصطلحات السياحية</a>
+        <a href="essays-history-gods.html">المقالي والآلهة</a>
+      </nav>
+    </details>
+  </header>
+
+  <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-10 py-10 space-y-12">
+
+    <!-- Hero -->
+    <section class="bg-gradient-to-br from-amber-50 via-white to-orange-50 border-2 border-amber-300 rounded-3xl p-6 sm:p-10 shadow-sm">
+      <div class="max-w-4xl space-y-5">
+        <div class="inline-flex items-center gap-2 bg-amber-100 border border-amber-300 text-amber-900 px-3.5 py-1.5 rounded-full text-xs font-bold">
+          <span>🎯</span>
+          <span>من الصفر للاحتراف — شرح كامل بدون أي تلخيص أو حذف</span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-black text-slate-900">
+          دليلك الكامل لاجتياز امتحان <span class="text-amber-700">اللغة الإسبانية</span> بالدرجة النهائية
+        </h1>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          لو لسه مبتدئ ومبتعرفش أي كلمة في الإسباني، المنصة دي اتبنت مخصوص علشانك: كل ورقة وكل جملة وكل تمرين في ملازم الدكتور مترجم كلمة بكلمة، مشروح بالعربي البسيط، ومجهز بتدريبات تفاعلية ومقالي جاهز للحفظ علشان ما تضيعش ولا درجة في الامتحان.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#exam-guide" class="bg-rose-600 hover:bg-rose-700 text-white px-6 py-3 rounded-xl font-bold text-sm shadow transition">
+            📝 شوف الامتحان هييجي إزاي ↓
+          </a>
+          <a href="grammar-ser-estar-hay.html" class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-xl font-bold text-sm shadow transition">
+            🚀 ابدأ بأهم قاعدة: Ser / Estar / Hay
+          </a>
+          <a href="essays-history-gods.html" class="bg-white hover:bg-amber-50 text-amber-900 border border-amber-300 px-5 py-3 rounded-xl font-bold text-sm shadow-sm transition">
+            🏛️ احفظ المقالي (خوفو والملوك والآلهة)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exam Blueprint -->
+    <section id="exam-guide" class="scroll-mt-32 space-y-6">
+      <div class="bg-gradient-to-br from-rose-50 via-white to-amber-50 border-2 border-rose-300 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-rose-200 pb-4">
+          <div>
+            <span class="text-xs font-bold text-rose-700 uppercase tracking-wider block" dir="ltr">EXAM STRATEGY & QUESTION TYPES</span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900">الامتحان هييجي إزاي؟ (تحليل كل الأسئلة المتوقعة)</h2>
+          </div>
+          <span class="text-xs font-extrabold bg-rose-100 text-rose-950 border border-rose-300 px-3 py-1.5 rounded-full">
+            ٦ أنماط أسئلة مضمونة
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm">
+          <div class="bg-white rounded-2xl p-4 border border-amber-200 shadow-sm space-y-2">
+            <span class="inline-block bg-amber-100 text-amber-950 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">١. القواعد (Ser / Estar)</span>
+            <h3 class="font-black text-slate-900">أكمل أو اختر الشكل الصحيح</h3>
+            <p class="text-slate-600 text-xs">جمل زي الـ ٣٢ جملة في الملزمة: هل الصفة ثابتة/هوية/جنسية/مادة/ساعة (<span class="es">Ser</span>) ولا مكان/حالة مؤقتة/شعور (<span class="es">Estar</span>)؟</p>
+            <a href="grammar-ser-estar-hay.html#ser-estar-drill" class="inline-block text-amber-700 font-bold hover:underline">تدرب على الـ ٣٢ جملة ←</a>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-amber-200 shadow-sm space-y-2">
+            <span class="inline-block bg-teal-100 text-teal-900 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">٢. القواعد (Hay / Está / Están)</span>
+            <h3 class="font-black text-slate-900">اختر أو أكمل بين Hay و Está</h3>
+            <p class="text-slate-600 text-xs">السر السحري: لو فيه نكرة أو رقم أو كمية (<span class="es">un, una, muchos, dos</span>) تختار <span class="es">Hay</span>. لو فيه معرفة (<span class="es">el, la, los, las</span>) أو اسم شخص تختار <span class="es">Está / Están</span>.</p>
+            <a href="grammar-ser-estar-hay.html#hay-estar-drill" class="inline-block text-teal-700 font-bold hover:underline">تدرب على الـ ٢٠ جملة ←</a>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-amber-200 shadow-sm space-y-2">
+            <span class="inline-block bg-indigo-100 text-indigo-900 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">٣. أدوات الاستفهام والترتيب</span>
+            <h3 class="font-black text-slate-900">أكمل بأداة الاستفهام + رتب الجملة</h3>
+            <p class="text-slate-600 text-xs">أسئلة <span class="es">¿Dónde?, ¿Cuándo?, ¿Cómo?, ¿Por qué?, ¿Cuánto?, ¿Quién?, ¿Cuál?</span> + سؤال ترتيب الجملة بدءًا بظرف التكرار (تمرين 5.10).</p>
+            <a href="grammar-interrogatives-order.html" class="inline-block text-indigo-700 font-bold hover:underline">ادرس الـ ٢٠ سؤال + الـ ١٠ جمل ←</a>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-amber-200 shadow-sm space-y-2">
+            <span class="inline-block bg-emerald-100 text-emerald-900 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">٤. الأفعال (Trabajar / Llamarse)</span>
+            <h3 class="font-black text-slate-900">تصريف الأفعال مع الضمائر</h3>
+            <p class="text-slate-600 text-xs">جدول تصريف <span class="es">trabajar</span> (فعل عادي) و<span class="es">llamarse</span> (فعل انعكاسي) و<span class="es">ser / tener</span>. ممكن يجيب لك ضمير ويطلب التصريف.</p>
+            <a href="grammar-ser-estar-hay.html#verbs-table" class="inline-block text-emerald-700 font-bold hover:underline">احفظ الجدول كاملًا ←</a>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-amber-200 shadow-sm space-y-2">
+            <span class="inline-block bg-sky-100 text-sky-900 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">٥. المفردات والوحدات (22 و 36) + المصطلحات</span>
+            <h3 class="font-black text-slate-900">ترجمة، صح/غلط، توصيل، اختيارات</h3>
+            <p class="text-slate-600 text-xs">كلمات السوق والأكل (وحدة 22)، حوار الفندق والحجز (وحدة 36)، وجدول الـ ٣٤ مصطلح سياحي (عربي ↔ إسباني).</p>
+            <a href="terminology.html" class="inline-block text-sky-700 font-bold hover:underline">راجع الـ ٣٤ مصطلح سياحي ←</a>
+          </div>
+
+          <div class="bg-rose-50 rounded-2xl p-4 border-2 border-rose-300 shadow-sm space-y-2">
+            <span class="inline-block bg-rose-600 text-white font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">٦. السؤال المقالي (مهم جدًا)</span>
+            <h3 class="font-black text-rose-950">ملوك مصر والآلهة بالإسبانية</h3>
+            <p class="text-rose-950 text-xs">كتابة فقرة بالإسباني عن <strong>خوفو والهرم الأكبر</strong> (وخفرع ومنكاورع)، أو ملوك الدولة الحديثة (تحتمس الثالث، رمسيس الثاني، أمنحتب الثالث، توت عنخ آمون)، أو الآلهة.</p>
+            <a href="essays-history-gods.html" class="inline-block text-rose-800 font-extrabold hover:underline">افتح صفحة المقالي الجاهز للحفظ ←</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Minute Pronunciation Guide from Zero -->
+    <section id="pronunciation" class="scroll-mt-32 bg-white rounded-3xl border border-papyrus-300 p-6 sm:p-8 shadow-sm space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div>
+          <span class="text-xs font-bold text-amber-700 uppercase block" dir="ltr">SPANISH READING IN 2 MINUTES</span>
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900">قبل ما تبدأ: إزاي تقرأ الإسباني في دقيقتين (لو إنت صفر)</h2>
+        </div>
+      </div>
+      <p class="text-sm text-slate-700">الإسباني أسهل لغة في القراءة لأن <strong>اللي بتشوفه بتقرأه</strong> تقريبًا! احفظ بس الـ ٧ قواعد دي:</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
+          <div class="font-black text-amber-900">1. حرف <span class="es">H</span> صامت</div>
+          <p class="text-slate-600 mt-1">لا يُنطق أبدًا! مثل: <span class="es">hotel</span> (أوتيل)، <span class="es">hay</span> (آي)، <span class="es">habitación</span> (أبيتاسيون).</p>
+        </div>
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
+          <div class="font-black text-amber-900">2. حرف <span class="es">J</span> = خ</div>
+          <p class="text-slate-600 mt-1">يُنطق (خ) زي العربي! مثل: <span class="es">ajo</span> (آخو)، <span class="es">trabajar</span> (تراباخار).</p>
+        </div>
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
+          <div class="font-black text-amber-900">3. حرف <span class="es">LL</span> = ي</div>
+          <p class="text-slate-600 mt-1">تُنطق (ي) مشددة! مثل: <span class="es">llamarse</span> (يامارسيه)، <span class="es">llave</span> (يافيه).</p>
+        </div>
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
+          <div class="font-black text-amber-900">4. حرف <span class="es">Ñ</span> = ني</div>
+          <p class="text-slate-600 mt-1">مثل: <span class="es">España</span> (إسبانيا)، <span class="es">mañana</span> (مانيانا).</p>
+        </div>
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
+          <div class="font-black text-amber-900">5. حرف <span class="es">C</span> قبل <span class="es">e / i</span></div>
+          <p class="text-slate-600 mt-1">يُنطق (ث) أو (س): <span class="es">céntrico</span> (سينتريكو). ومع الباقي (ك): <span class="es">cama</span> (كاما).</p>
+        </div>
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
+          <div class="font-black text-amber-900">6. حرف <span class="es">G</span> قبل <span class="es">e / i</span> = خ</div>
+          <p class="text-slate-600 mt-1">يُنطق (خ): <span class="es">gente</span> (خينتيه). ومع الباقي (ج مصرية): <span class="es">gato</span> (جاتو).</p>
+        </div>
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
+          <div class="font-black text-amber-900">7. <span class="es">QU</span> = ك فقط</div>
+          <p class="text-slate-600 mt-1">الـ u لا تُنطق! مثل: <span class="es">qué</span> (كيه)، <span class="es">queso</span> (كيسو).</p>
+        </div>
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5">
+          <div class="font-black text-amber-900">8. علامة <span class="es">¿ ... ?</span></div>
+          <p class="text-slate-600 mt-1">في الإسباني السؤال يبدأ بـ <span class="es">¿</span> مقلوبة وينتهي بـ <span class="es">?</span> عادية!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Modules Grid -->
+    <section id="modules" class="scroll-mt-32 space-y-6">
+      <div class="flex items-center justify-between flex-wrap gap-3">
+        <div>
+          <span class="text-xs font-bold text-[#9b7949] uppercase block">أبواب المنهج الكامل</span>
+          <h2 class="text-2xl font-black text-slate-900">٦ وحدات شاملة تغطي كل ورقة في المنهج</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Module 1 -->
+        <a href="grammar-ser-estar-hay.html" class="bg-white rounded-2xl p-6 border-2 border-amber-200 shadow-sm card-hover flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-11 h-11 rounded-xl bg-amber-100 text-amber-900 flex items-center justify-center font-black text-lg">١</span>
+              <span class="text-[11px] font-bold bg-rose-50 text-rose-800 border border-rose-200 px-2.5 py-0.5 rounded-full">أهم قاعدة بالامتحان</span>
+            </div>
+            <h3 class="text-lg font-black text-slate-900 group-hover:text-amber-700 transition mb-2">
+              قواعد: Ser و Estar و Hay والأفعال
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              شرح مبسط من الصفر للضمائر، وتصريف <span class="es">trabajar / llamarse / ser / tener</span>، والفرق بين <span class="es">Ser</span> و<span class="es">Estar</span> (مع حل وشرح الـ ٣٢ جملة)، والفرق بين <span class="es">Hay</span> و<span class="es">Está(n)</span> (مع حل وشرح الـ ٢٠ جملة).
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-amber-700">
+            <span>ادخل وابدأ الشرح والتدريب</span>
+            <span class="group-hover:translate-x-[-3px] transition-transform">←</span>
+          </div>
+        </a>
+
+        <!-- Module 2 -->
+        <a href="grammar-interrogatives-order.html" class="bg-white rounded-2xl p-6 border-2 border-indigo-200 shadow-sm card-hover flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-900 flex items-center justify-center font-black text-lg">٢</span>
+              <span class="text-[11px] font-bold bg-indigo-50 text-indigo-800 border border-indigo-200 px-2.5 py-0.5 rounded-full">٢٠ سؤال + ١٠ ترتيب</span>
+            </div>
+            <h3 class="text-lg font-black text-slate-900 group-hover:text-indigo-700 transition mb-2">
+              أدوات الاستفهام وترتيب الجمل (5.10)
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              شرح كل أدوات الاستفهام (<span class="es">Qué, Cómo, Dónde, Cuándo, Por qué, Cuál, Cuánto, Quién</span>) مع أمثلة المحاضرة وحل الـ ٢٠ سؤال بالكامل + شرح وحل الـ ١٠ جمل لترتيب ظروف التكرار.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-indigo-700">
+            <span>ادخل لشرح الاستفهام والترتيب</span>
+            <span class="group-hover:translate-x-[-3px] transition-transform">←</span>
+          </div>
+        </a>
+
+        <!-- Module 3 -->
+        <a href="unit-22-alimentos.html" class="bg-white rounded-2xl p-6 border-2 border-emerald-200 shadow-sm card-hover flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-900 flex items-center justify-center font-black text-lg">٣</span>
+              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 px-2.5 py-0.5 rounded-full">الوحدة 22 (ص 94–97)</span>
+            </div>
+            <h3 class="text-lg font-black text-slate-900 group-hover:text-emerald-700 transition mb-2">
+              الأغذية والسوق (Los alimentos II)
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              كل كلمات السوبرماركت والفاكهة والخضار، العبارات المفيدة، حوار السوق كاملًا مترجمًا، وجميع التمارين (1 إلى 6) بما فيها قاعدة <span class="es">-ero / -ría</span> والكلمات المتقاطعة.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-emerald-700">
+            <span>ادخل للوحدة 22 كاملة</span>
+            <span class="group-hover:translate-x-[-3px] transition-transform">←</span>
+          </div>
+        </a>
+
+        <!-- Module 4 -->
+        <a href="unit-36-hotel.html" class="bg-white rounded-2xl p-6 border-2 border-sky-200 shadow-sm card-hover flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-11 h-11 rounded-xl bg-sky-100 text-sky-900 flex items-center justify-center font-black text-lg">٤</span>
+              <span class="text-[11px] font-bold bg-sky-50 text-sky-800 border border-sky-200 px-2.5 py-0.5 rounded-full">الوحدة 36 (ص 146–149)</span>
+            </div>
+            <h3 class="text-lg font-black text-slate-900 group-hover:text-sky-700 transition mb-2">
+              في الفندق (En el hotel)
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              كل مصطلحات الاستقبال والغرف والحجز، العبارات المفيدة، حوار روسا وفندق لا باهيا كاملًا مترجمًا، وحل جميع التمارين (1 إلى 6: صح/غلط، اختيارات، ترتيب حروف، توصيل، كلمات متقاطعة).
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-sky-700">
+            <span>ادخل للوحدة 36 كاملة</span>
+            <span class="group-hover:translate-x-[-3px] transition-transform">←</span>
+          </div>
+        </a>
+
+        <!-- Module 5 -->
+        <a href="terminology.html" class="bg-white rounded-2xl p-6 border-2 border-teal-200 shadow-sm card-hover flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-11 h-11 rounded-xl bg-teal-100 text-teal-900 flex items-center justify-center font-black text-lg">٥</span>
+              <span class="text-[11px] font-bold bg-teal-50 text-teal-800 border border-teal-200 px-2.5 py-0.5 rounded-full">٣٤ مصطلح إرشاد</span>
+            </div>
+            <h3 class="text-lg font-black text-slate-900 group-hover:text-teal-700 transition mb-2">
+              المصطلحات السياحية المتخصصة
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              جدول <span class="es">Terminología especializada</span> بالكامل (٣٤ مصطلحًا) بالنطق العربي والبحث الفوري وبطاقات الحفظ والاختبار التفاعلي (عربي ↔ إسباني).
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-teal-700">
+            <span>ادخل لقاموس المصطلحات</span>
+            <span class="group-hover:translate-x-[-3px] transition-transform">←</span>
+          </div>
+        </a>
+
+        <!-- Module 6 -->
+        <a href="essays-history-gods.html" class="bg-white rounded-2xl p-6 border-2 border-rose-300 shadow-sm card-hover flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-11 h-11 rounded-xl bg-rose-100 text-rose-900 flex items-center justify-center font-black text-lg">٦</span>
+              <span class="text-[11px] font-bold bg-rose-600 text-white px-2.5 py-0.5 rounded-full">المقالي والآلهة</span>
+            </div>
+            <h3 class="text-lg font-black text-slate-900 group-hover:text-rose-700 transition mb-2">
+              ملوك مصر والآلهة والمقالي الجاهز
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              ترجمة كاملة كلمة بكلمة لملزمة: <strong>خوفو والهرم الأكبر</strong>، تحتمس الثالث، رمسيس الثاني، أمنحتب الثالث، توت عنخ آمون، و<strong>أهم ٦ آلهة</strong> + نماذج مقالي سهلة ومختصرة للحفظ الفوري (خوفو، خفرع، منكاورع، الملوك، والآلهة).
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-rose-700">
+            <span>ادخل للمقالي والنصوص الكاملة</span>
+            <span class="group-hover:translate-x-[-3px] transition-transform">←</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-slate-900 text-papyrus-200 border-t-2 border-amber-600 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col items-center justify-center gap-2 text-center">
+      <b class="text-base font-bold text-white">منصة سياحة 2026 — اللغة الإسبانية السياحية</b>
+      <small class="text-xs text-amber-400" dir="ltr">Fares Mohamed • Tourism 2026</small>
+    </div>
+  </footer>
+
+  <script src="../assets/course-ui.js" defer></script>
+  <script src="spanish-ui.js"></script>
+</body>
+</html>
